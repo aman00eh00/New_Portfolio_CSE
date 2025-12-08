@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroBg from "@assets/generated_images/dark_abstract_cyber_security_network_mesh_background.png";
-import profilePic from "@assets/AmanPic2_1765175288847.jpg";
+import profilePic from "@assets/6174436678722849887_1765175518800.jpg";
 
 export default function Hero() {
   return (

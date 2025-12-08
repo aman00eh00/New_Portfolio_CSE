@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { GraduationCap, Briefcase } from "lucide-react";
-import profilePic from "@assets/AmanPic2_1765175288847.jpg";
+import profilePic from "@assets/6174436678722849887_1765175518800.jpg";
 
 export default function About() {
   return (
