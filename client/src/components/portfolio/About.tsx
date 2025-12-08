@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { GraduationCap, Briefcase } from "lucide-react";
-import profilePic from "@assets/6174436678722849887_1765175518800.jpg";
+import profilePic from "@assets/6174436678722849887-fotor-bg-remover-2025120812540_1765175777911.png";
 
 export default function About() {
   return (
