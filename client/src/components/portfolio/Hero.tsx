@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroBg from "@assets/generated_images/dark_abstract_cyber_security_network_mesh_background.png";
+import profilePic from "@assets/AmanPic2_1765175288847.jpg";
 
 export default function Hero() {
   return (
@@ -15,9 +16,25 @@ export default function Hero() {
 
       <div className="container relative z-10 px-6 text-center">
         <motion.div
+          initial={{ opacity: 0, scale: 0.5 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.5 }}
+          className="mb-8 relative inline-block"
+        >
+          <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-primary/20 shadow-[0_0_30px_theme(colors.primary.DEFAULT)] mx-auto relative z-10">
+            <img 
+              src={profilePic} 
+              alt="Aman Kumar Sharma" 
+              className="w-full h-full object-cover"
+            />
+          </div>
+          <div className="absolute inset-0 rounded-full bg-primary/20 blur-xl -z-10 animate-pulse" />
+        </motion.div>
+
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
         >
           <span className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 text-sm font-medium mb-6 backdrop-blur-sm">
             Available for Hire
