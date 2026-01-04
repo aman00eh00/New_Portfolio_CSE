@@ -1,10 +1,24 @@
+import { memo } from "react";
 import { motion } from "framer-motion";
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroBg from "@assets/generated_images/dark_abstract_cyber_security_network_mesh_background.png";
 import profilePic from "@assets/6174436678722849887-fotor-bg-remover-2025120812540_1765175777911.png";
 
-export default function Hero() {
+function SocialLink({ href, icon }: { href: string; icon: React.ReactNode }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="p-3 rounded-full bg-secondary/50 hover:bg-primary/20 hover:text-primary transition-colors border border-white/5"
+    >
+      {icon}
+    </a>
+  );
+}
+
+const Hero = memo(function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
       {/* Background with overlay */}
@@ -88,17 +102,6 @@ export default function Hero() {
       </motion.div>
     </section>
   );
-}
+});
 
-function SocialLink({ href, icon }: { href: string; icon: React.ReactNode }) {
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="p-3 rounded-full bg-secondary/50 hover:bg-primary/20 hover:text-primary transition-colors border border-white/5"
-    >
-      {icon}
-    </a>
-  );
-}
+export default Hero;
